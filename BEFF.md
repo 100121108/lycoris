@@ -1,5 +1,8 @@
 # lycoris — BEFF
 
+> [!WARNING]
+> I have only tested this on macOS, but the functionality / logic should remain the same no matter the OS.
+
 Using **lycoris** for GTA 5 BEFF is practically 1:1 steps as using [Arcai Router](https://www.arcai.com/router/) for BEFF.
 
 The only difference is you set your DNS to the DNS server lycoris runs rather than connecting to a custom hotspot.
