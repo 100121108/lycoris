@@ -20,7 +20,12 @@ impl LockRule {
 }
 
 const PS5_RULE: LockRule = LockRule {
-    hosts: &["pushcl.np.communication.playstation.net"],
+    hosts: &[
+        "pushcl.np.communication.playstation.net",
+        "crews-gta5-prod.ros.rockstargames.com",
+        "prs-gta5-prod.ros.rockstargames.com",
+        "tm-gta5-prod.ros.rockstargames.com",
+    ],
     blocked_lengths: &[
         (1, 1),
         (10, 62),
