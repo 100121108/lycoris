@@ -7,7 +7,7 @@ An open-source alternative to [Arcai's](https://www.arcai.com/) **PS5 Lock** fun
 Run the binary from a terminal:
 
 ```
-./lycoris-oss
+sudo ./lycoris-oss
 ```
 
 On Windows, double-click `lycoris-oss.exe` or run it from a terminal.
