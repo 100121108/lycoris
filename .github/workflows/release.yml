@@ -104,6 +104,7 @@ jobs:
             echo "| --- | --- |"
             for f in artifacts/*/*.md5; do
               read -r hash name < "$f" || true
+              name="${name%$'\r'}"
               echo "| $(basename "$name") | \`$hash\` |"
             done
           } > release-body.md
