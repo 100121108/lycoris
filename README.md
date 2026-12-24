@@ -1,5 +1,6 @@
 > [!NOTE]
 > This is technically in its "beta" / early stages, so any issues / problems create an [issue](https://github.com/100121108/lycoris/issues).
+> Xbox/PS4 support will be added some time after Christmas.
 
 # lycoris
 
