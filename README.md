@@ -5,6 +5,8 @@
 
 A open-source alternative to [Arcai's](https://www.arcai.com/) **PS5 Lock** functionality.
 
+![lycoris preview](docs/images/lycoris-preview.png)
+
 ## How it works
 
 ![architecture](docs/images/architecture-light.png#gh-light-mode-only)
